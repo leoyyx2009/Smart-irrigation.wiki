@@ -32,15 +32,25 @@ The CR1000 is a kind of datalogger. It consists of a measurement and control mod
 
 ## Tutorial for installing: 
 [Tutorial 1](http://www.campbellsci.com/videos?video=11 )
+
 [Tutorial 2](http://www.campbellsci.com/videos?video=12 )
+
 [Tutorial 3](http://www.campbellsci.com/videos?video=80)
+
 [Tutorial 4](http://www.campbellsci.com/videos?video=81)
+
 [Tutorial 5](http://www.campbellsci.com/videos?video=82)
+
 [Tutorial 6](http://www.campbellsci.com/videos?video=83)
+
 [Tutorial 7](http://www.campbellsci.com/videos?video=78)
+
 [Tutorial 8](http://www.campbellsci.com/videos?video=66)
+
 [Tutorial 9](http://www.campbellsci.com/videos?video=67)
+
 [Tutorial 10](http://www.campbellsci.com/videos?video=74)
+
 [Tutorial 11](http://www.campbellsci.com/videos?video=68)
 
 ## The problem set and decision making:
