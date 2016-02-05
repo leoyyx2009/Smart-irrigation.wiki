@@ -9,7 +9,7 @@ This document describes the wireless sensing prototype system that will be deliv
 
 * The nodes: Campbell Scientific CWS 655 (price: xxxxxxx)
 
-<img src="https://github.com/leoyyx2009/Smart-irrigation/blob/master/2.png" width="300" height="300" />
+<img src="https://github.com/leoyyx2009/Smart-irrigation/blob/master/2.png" width="300" height="200" />
 
 
 It is a kind of cable-free sensor, which has 12 cm roads and monitors soil volumetric water content, bulk electrical conductivity, and temperature.
@@ -18,14 +18,14 @@ It is a kind of cable-free sensor, which has 12 cm roads and monitors soil volum
 
 * The Sensor Base: Campbell Scientific CWB100 and CR1000 (price: xxxxxxx)
 
-<img src="https://github.com/leoyyx2009/Smart-irrigation/blob/master/3.png" width="300" height="300" />
+<img src="https://github.com/leoyyx2009/Smart-irrigation/blob/master/3.png" width="300" height="200" />
 
 CWB100 is the master radio in a Campbell Scientific wireless-sensor network
 It polls and stores data from up to 50 wireless sensors, and then passed that data to a datalogger. 
 
 ![](https://github.com/leoyyx2009/Smart-irrigation/blob/master/8.png)
 
-<img src="https://github.com/leoyyx2009/Smart-irrigation/blob/master/4.png" width="300" height="300" />
+<img src="https://github.com/leoyyx2009/Smart-irrigation/blob/master/4.png" width="300" height="200" />
 
 The CR1000 is a kind of datalogger. It consists of a measurement and control module and a wiring panel. It measures sensors, drives direct communications and telecommunications, reduces data, controls external devices, and stores data and programs in on-board, non-volatile storage.
 ![](https://github.com/leoyyx2009/Smart-irrigation/blob/master/6.png)
