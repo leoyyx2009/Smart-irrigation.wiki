@@ -9,7 +9,8 @@ This document describes the wireless sensing prototype system that will be deliv
 
 * The nodes: Campbell Scientific CWS 655 (price: xxxxxxx)
 
-![](https://github.com/leoyyx2009/Smart-irrigation/blob/master/2.png  =100x20)
+<img src="https://github.com/leoyyx2009/Smart-irrigation/blob/master/2.png" alt="Drawing" style="width: 200px;"/>
+
 
 It is a kind of cable-free sensor, which has 12 cm roads and monitors soil volumetric water content, bulk electrical conductivity, and temperature.
 
