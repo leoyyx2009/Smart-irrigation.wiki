@@ -75,7 +75,7 @@ I would not say this is the only method we can try, but at this moment the WiFi 
 
 * 4.Why do we need datalogger?
 
-I wouldn’t to say that we have to use this. However, this is a good choice from my point of view, because the datalogger can provide me the methods to manage and communicate with sensors, and also it provides a lot of ports to connect with different device. It is very time-consuming that we build up everything from zero.
+I wouldn’t say that we have to use this. However, this is a good choice from my point of view, because the datalogger can provide me the methods to manage and communicate with sensors, and also it provides a lot of ports to connect with different device. It is very time-consuming that we build up everything from zero.
 
 * 5.How many sensors do we need?
 
