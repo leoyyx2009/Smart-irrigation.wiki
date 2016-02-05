@@ -4,3 +4,5 @@ This document describes the wireless sensing prototype system that will be deliv
 ## The short and long-term goals： 
 * a. Establish the communication between sensors and control system.
 * b. Establish the communication between control system and the base.
+## Main Hardwares:
+The nodes: Campbell Scientific CWS 655 (price: xxxxxxx)
