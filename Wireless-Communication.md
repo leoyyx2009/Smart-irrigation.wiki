@@ -18,30 +18,30 @@ It is a kind of cable-free sensor, which has 12 cm roads and monitors soil volum
 
 * The Sensor Base: Campbell Scientific CWB100 and CR1000 (price: xxxxxxx)
 
-![](https://github.com/leoyyx2009/Smart-irrigation/blob/master/3.png)
+<img src="https://github.com/leoyyx2009/Smart-irrigation/blob/master/3.png" width="300" height="300" />
 
 CWB100 is the master radio in a Campbell Scientific wireless-sensor network
 It polls and stores data from up to 50 wireless sensors, and then passed that data to a datalogger. 
 
 ![](https://github.com/leoyyx2009/Smart-irrigation/blob/master/8.png)
 
-![](https://github.com/leoyyx2009/Smart-irrigation/blob/master/4.png)
+<img src="https://github.com/leoyyx2009/Smart-irrigation/blob/master/4.png" width="300" height="300" />
 
 The CR1000 is a kind of datalogger. It consists of a measurement and control module and a wiring panel. It measures sensors, drives direct communications and telecommunications, reduces data, controls external devices, and stores data and programs in on-board, non-volatile storage.
 ![](https://github.com/leoyyx2009/Smart-irrigation/blob/master/6.png)
 
 ## Tutorial for installing: 
-http://www.campbellsci.com/videos?video=11 
-http://www.campbellsci.com/videos?video=12 
-http://www.campbellsci.com/videos?video=80
-http://www.campbellsci.com/videos?video=81
-http://www.campbellsci.com/videos?video=82
-http://www.campbellsci.com/videos?video=83
-http://www.campbellsci.com/videos?video=78
-http://www.campbellsci.com/videos?video=66
-http://www.campbellsci.com/videos?video=67
-http://www.campbellsci.com/videos?video=74
-http://www.campbellsci.com/videos?video=68
+[Tutorial 1](http://www.campbellsci.com/videos?video=11 )
+[Tutorial 2](http://www.campbellsci.com/videos?video=12 )
+[Tutorial 3](http://www.campbellsci.com/videos?video=80)
+[Tutorial 4](http://www.campbellsci.com/videos?video=81)
+[Tutorial 5](http://www.campbellsci.com/videos?video=82)
+[Tutorial 6](http://www.campbellsci.com/videos?video=83)
+[Tutorial 7](http://www.campbellsci.com/videos?video=78)
+[Tutorial 8](http://www.campbellsci.com/videos?video=66)
+[Tutorial 9](http://www.campbellsci.com/videos?video=67)
+[Tutorial 10](http://www.campbellsci.com/videos?video=74)
+[Tutorial 11](http://www.campbellsci.com/videos?video=68)
 
 ## The problem set and decision making:
 * 1.How to implement communication between the datalogger and our control system
